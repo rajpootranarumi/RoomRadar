@@ -1,0 +1,56 @@
+name: roomradar
+description: "RoomRadar Pro - Intelligent Campus Space Finder"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI and Typography
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  google_fonts: 8.2.1
+
+  # State Management
+  get: ^4.7.3
+
+  # Firebase Services
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  cloud_firestore: ^7.2.0
+  firebase_messaging: ^17.1.0
+
+  # SQLite and Local Database
+  sqflite: ^2.4.6
+  path: ^1.9.1
+  sqflite_common_ffi_web: ^1.3.2
+
+  # Supabase Integration
+  supabase_flutter: ^2.18.4
+
+  # Timetable Upload
+  file_picker: 13.6.1
+
+  # Backend API Communication
+  http: ^1.7.0
+
+  # Appearance Preferences
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/
+    - assets/illustrations/services/

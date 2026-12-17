@@ -1,0 +1,110 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+# Node.js Notification Backend
+notification_backend/node_modules/
+notification_backend/.env
+notification_backend/*.log
+
+# Firebase Private Credentials
+**/firebase-adminsdk-*.json
+**/*service-account*.json
+**/roomradar-admin.json
+
+# Node.js Backend
+node_modules/
+*.log
+
+# Python Timetable Backend
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Firebase Private Credentials
+*firebase-adminsdk*.json
+*service-account*.json
+*serviceAccount*.json
+*service_account*.json
+*ServiceAccount*.json
+roomradar-admin.json
+credentials.json
+private-key.json
+
+# Firebase Local Files
+.firebase/
+
+# Signing Credentials
+*.jks
+*.keystore
+key.properties
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Backup Files
+*.bak
+*.backup
+*.tmp
+*.old
+*.orig
+
+# Migration Reports
+RoomRadar_Theme_Migration_Report.md
+
+# Local Configuration
+android/local.properties
+.vscode/

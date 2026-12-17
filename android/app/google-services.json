@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "729602980006",
+    "project_id": "roomradar-48c41",
+    "storage_bucket": "roomradar-48c41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729602980006:android:2d71dc5279696f0a9cdc67",
+        "android_client_info": {
+          "package_name": "com.example.roomradar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD32mUJg_VNvNp2zYy4mgIhQk2gFpaXyZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

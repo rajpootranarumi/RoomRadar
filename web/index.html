@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+
+  <meta
+          content="IE=Edge"
+          http-equiv="X-UA-Compatible"
+  >
+
+  <meta
+          name="description"
+          content="RoomRadar Pro - Intelligent Campus Space Finder"
+  >
+
+  <meta
+          name="mobile-web-app-capable"
+          content="yes"
+  >
+
+  <meta
+          name="apple-mobile-web-app-status-bar-style"
+          content="black"
+  >
+
+  <meta
+          name="apple-mobile-web-app-title"
+          content="RoomRadar Pro"
+  >
+
+  <link
+          rel="apple-touch-icon"
+          href="icons/Icon-192.png"
+  >
+
+  <link
+          rel="icon"
+          type="image/png"
+          href="favicon.png"
+  >
+
+  <title>RoomRadar Pro</title>
+
+  <link
+          rel="manifest"
+          href="manifest.json"
+  >
+
+</head>
+
+<body>
+
+<!-- Firebase Messaging Service Worker -->
+
+<script>
+
+  if ("serviceWorker" in navigator) {
+
+    navigator.serviceWorker.register(
+      "firebase-messaging-sw.js",
+      {
+        scope:
+          "/firebase-cloud-messaging-push-scope"
+      }
+    )
+
+    .then(function(registration) {
+
+      console.log(
+        "RoomRadar FCM Worker Registered",
+        registration.scope
+      );
+
+    })
+
+    .catch(function(error) {
+
+      console.error(
+        "FCM Worker Registration Failed",
+        error
+      );
+
+    });
+
+  }
+
+</script>
+
+<!-- Flutter Application -->
+
+<script
+        src="flutter_bootstrap.js"
+        async
+></script>
+
+</body>
+</html>

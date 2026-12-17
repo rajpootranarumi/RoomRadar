@@ -1,0 +1,5997 @@
+{
+  "semester": "FA26",
+  "source": "CS.pdf, generated 18/09/2026",
+  "rooms": [
+    {
+      "id": "A1.1",
+      "capacity": 63,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "A1.2",
+      "capacity": 63,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "A1.3",
+      "capacity": 63,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "A2.1",
+      "capacity": 63,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "A2.2",
+      "capacity": 63,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "A3",
+      "capacity": 63,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "B1",
+      "capacity": 100,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "B10",
+      "capacity": 70,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "B11",
+      "capacity": 70,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "B12",
+      "capacity": 100,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "B2",
+      "capacity": 40,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "B4",
+      "capacity": 40,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "B5",
+      "capacity": 70,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "B6",
+      "capacity": 40,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C1",
+      "capacity": 77,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C1.1",
+      "capacity": 77,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C1.2",
+      "capacity": 48,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C1.3",
+      "capacity": 77,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C1.4",
+      "capacity": 77,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C1.5",
+      "capacity": 35,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C1.6",
+      "capacity": 35,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C2.2",
+      "capacity": 48,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C2.3",
+      "capacity": 48,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C2.4",
+      "capacity": 77,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C2.5",
+      "capacity": 77,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C3",
+      "capacity": 36,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C4",
+      "capacity": 77,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "C5",
+      "capacity": 77,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-1",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-10",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-11",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-12",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-2",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-3",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-4",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-5",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-6",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-7",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-8",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "CLab-9",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "D1",
+      "capacity": 72,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "D2",
+      "capacity": 63,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "D3",
+      "capacity": 63,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "D4",
+      "capacity": 66,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "D6",
+      "capacity": 72,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "D7",
+      "capacity": 72,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "D8",
+      "capacity": 72,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "D9",
+      "capacity": 72,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "DLD Lab",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "HEC Smart Class Room",
+      "capacity": 30,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "Networking Lab",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "Physics Lab",
+      "capacity": null,
+      "type": "Lab",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "Seminar Room (D Block)",
+      "capacity": null,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "W1",
+      "capacity": 73,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "W2",
+      "capacity": 81,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "W3",
+      "capacity": 73,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    },
+    {
+      "id": "W4",
+      "capacity": 81,
+      "type": "Classroom",
+      "floor": null,
+      "equipment": []
+    }
+  ],
+  "events": [
+    {
+      "day": "Monday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Functional English",
+      "teacher": "ME Saiqa Hafeez",
+      "room": "C5",
+      "start": 820,
+      "end": 905,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Exploring Quantitative Skills",
+      "teacher": "MT Dr Shaheen",
+      "room": "C1.3",
+      "start": 905,
+      "end": 990,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Functional English",
+      "teacher": "ME Saiqa Hafeez",
+      "room": "C1.1",
+      "start": 595,
+      "end": 680,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Applications of Information and Communication Technologies (2 hr)",
+      "teacher": "CS Ms. Samra Firdous Sabir",
+      "room": "D1",
+      "start": 680,
+      "end": 795,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Exploring Quantitative Skills",
+      "teacher": "MT Dr Shaheen",
+      "room": "C2.5",
+      "start": 820,
+      "end": 905,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME M Nawaz",
+      "room": "W3",
+      "start": 595,
+      "end": 680,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Object Oriented Programming (Lab)",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "CLab-10",
+      "start": 680,
+      "end": 765,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Mr. Hafiz Usama Siddiqui",
+      "room": "B5",
+      "start": 820,
+      "end": 905,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Applied Physics (2 hr)",
+      "teacher": "ME Hassan Iqbal",
+      "room": "W3",
+      "start": 680,
+      "end": 795,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Object Oriented Programming",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "D7",
+      "start": 595,
+      "end": 680,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Mr. Hafiz Usama Siddiqui",
+      "room": "B12",
+      "start": 905,
+      "end": 990,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Data Structures",
+      "teacher": "CS Ms. Tahreem Saeed",
+      "room": "C1",
+      "start": 595,
+      "end": 680,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Fundamentals of Digital Logic Design (2 hr)",
+      "teacher": "EE Mr. Khalid Majeed",
+      "room": "B11",
+      "start": 680,
+      "end": 795,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Data Structures (Lab)",
+      "teacher": "CS Ms. Tahreem Saeed",
+      "room": "CLab-1",
+      "start": 820,
+      "end": 990,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Data Structures",
+      "teacher": "CS Ms. Tahreem Saeed",
+      "room": "C5",
+      "start": 680,
+      "end": 765,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C1.2",
+      "start": 820,
+      "end": 905,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Data Structures (Lab)",
+      "teacher": "CS Mr. Imran Shahzad",
+      "room": "CLab-3",
+      "start": 680,
+      "end": 765,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME MR Shamaim",
+      "room": "C2.3",
+      "start": 595,
+      "end": 680,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Data Structures (Lab)",
+      "teacher": "CS Mr. Imran Shahzad",
+      "room": "CLab-3",
+      "start": 820,
+      "end": 905,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C1",
+      "start": 905,
+      "end": 990,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Fundamentals of Digital Logic Design (2 hr)",
+      "teacher": "EE Dr. waqar Tahir",
+      "room": "C1.2",
+      "start": 680,
+      "end": 795,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME MR Shamaim",
+      "room": "B12",
+      "start": 510,
+      "end": 595,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Data Structures",
+      "teacher": "CS Mr. Imran Shahzad",
+      "room": "B5",
+      "start": 595,
+      "end": 680,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Fundamentals of Digital Logic Design (2 hr)",
+      "teacher": "EE Dr. M. Saqlain",
+      "room": "W2",
+      "start": 680,
+      "end": 795,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "B12",
+      "start": 595,
+      "end": 680,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Information Security (Lab)",
+      "teacher": "CS Ms. Mahnoor Fatima",
+      "room": "Networking Lab",
+      "start": 510,
+      "end": 680,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Professional Practices (2 hr)",
+      "teacher": "CVE Engr. M. Yousaf Mushtaq",
+      "room": "C2.2",
+      "start": 680,
+      "end": 795,
+      "page": 1
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Artificial Intelligence (Lab)",
+      "teacher": "CS Mr. Manzar Abbas",
+      "room": "CLab-9",
+      "start": 510,
+      "end": 680,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Computer Networks (2 hr)",
+      "teacher": "SE Ms. Abida Kausar",
+      "room": "B5",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "B10",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Ms. Rimsha Rafiq",
+      "room": "B11",
+      "start": 510,
+      "end": 595,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "C1.6",
+      "start": 595,
+      "end": 680,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Dr Rida Ayyaz",
+      "room": "C2.4",
+      "start": 820,
+      "end": 905,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "SE Mr. Muhammad Ali Shahid",
+      "room": "D7",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Ms. Rimsha Rafiq",
+      "room": "C1.4",
+      "start": 905,
+      "end": 990,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "CS Mr. Ali Sher Kashif",
+      "room": "C1.4",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "SE Mr. Muhammad Ali Shahid",
+      "room": "CLab-1",
+      "start": 510,
+      "end": 680,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Ms. Rimsha Rafiq",
+      "room": "C4",
+      "start": 820,
+      "end": 905,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "CLab-3",
+      "start": 595,
+      "end": 680,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "A2.1",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Ms. Nosheen Ramzan",
+      "room": "C2.4",
+      "start": 905,
+      "end": 990,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "SE Mr. Muhammad Jamshaid Iqbal",
+      "room": "D8",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Ms. Nosheen Ramzan",
+      "room": "C1.3",
+      "start": 595,
+      "end": 680,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "CLab-11",
+      "start": 820,
+      "end": 990,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "CS Ms. Huma Nisar",
+      "room": "C1.3",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "CS Ms. Huma Nisar",
+      "room": "CLab-7",
+      "start": 510,
+      "end": 680,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Machine Learning Fundamentals (2 hr)",
+      "teacher": "CS Ms. Raheela Shahzadi",
+      "room": "C1",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Linear Algebra",
+      "teacher": "MT Dr. Naeem",
+      "room": "C2.4",
+      "start": 595,
+      "end": 680,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Advance Database Systems (Lab)",
+      "teacher": "CS Mr. Syed Anwaar Mehdi",
+      "room": "CLab-10",
+      "start": 820,
+      "end": 990,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Theory of Automata",
+      "teacher": "CS Dr. Yawar Abbas Abid",
+      "room": "C5",
+      "start": 595,
+      "end": 680,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "MT Dr. Manzoor",
+      "room": "C5",
+      "start": 510,
+      "end": 595,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Advanced Web Technologies (2 hr)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "W4",
+      "start": 680,
+      "end": 795,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Machine Learning Fundamentals (Lab)",
+      "teacher": "CS Ms. Raheela Shahzadi",
+      "room": "CLab-7",
+      "start": 820,
+      "end": 990,
+      "page": 2
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Machine Learning Fundamentals (Lab)",
+      "teacher": "SE Ms. Rehana Ghulam",
+      "room": "CLab-4",
+      "start": 510,
+      "end": 680,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Advanced Web Technologies (Lab)",
+      "teacher": "SE Mr. Khuram Nisar",
+      "room": "CLab-9",
+      "start": 820,
+      "end": 990,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BCS-7-B",
+      "subject": "Compiler Construction (Lab)",
+      "teacher": "CS Ms. Azka Riaz",
+      "room": "CLab-10",
+      "start": 510,
+      "end": 680,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BCS-7-B",
+      "subject": "HCI & Computer Graphics (2 hr)",
+      "teacher": "SE Mr. Waqar Ali",
+      "room": "A1.2",
+      "start": 680,
+      "end": 795,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BCS-7-B",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "EE Ms. Maham Fatima",
+      "room": "CLab-2",
+      "start": 820,
+      "end": 990,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BCS-7-D",
+      "subject": "Introduction to Computer Architecture (2 hr)",
+      "teacher": "EE Ms. Maham Fatima",
+      "room": "B12",
+      "start": 680,
+      "end": 795,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BCS-7-D",
+      "subject": "E-Commerce and Digital Marketing (Lab)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "CLab-8",
+      "start": 510,
+      "end": 680,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BCS-7-D",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "EE Engr. Sohaib",
+      "room": "CLab-3",
+      "start": 905,
+      "end": 990,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BCS-7-F",
+      "subject": "E-Commerce and Digital Marketing (2 hr)",
+      "teacher": "SE Mr. Hafiz Muhammad Mudasar",
+      "room": "C2.4",
+      "start": 680,
+      "end": 795,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BCS-7-F",
+      "subject": "Compiler Construction (Lab)",
+      "teacher": "CS Mr. Syed Nasir Mehdi",
+      "room": "CLab-2",
+      "start": 510,
+      "end": 680,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "SP23-BCS-8-A",
+      "subject": "Parallel and Distributed Computing (2 hr)",
+      "teacher": "CS Mr. Gohar Liaqat",
+      "room": "D3",
+      "start": 680,
+      "end": 795,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "SP23-BCS-8-A",
+      "subject": "Fundamentals of Marketing",
+      "teacher": "MS Dr. Rahib Ali",
+      "room": "C1.1",
+      "start": 820,
+      "end": 905,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "SP23-BCS-8-A",
+      "subject": "Theory of Programming Languages",
+      "teacher": "CS Mr. Ahmad Shaf",
+      "room": "C1.1",
+      "start": 905,
+      "end": 990,
+      "page": 3
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Pre-Calculus I (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "D4",
+      "start": 510,
+      "end": 595,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Discrete Structures",
+      "teacher": "CS Mr. Bilal Shabbr Qaisar",
+      "room": "C1.1",
+      "start": 680,
+      "end": 765,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Functional English",
+      "teacher": "CE Ms. Sabeen Amin",
+      "room": "C5",
+      "start": 905,
+      "end": 990,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Programming Fundamentals",
+      "teacher": "CS Mr. Fayez Afzaal",
+      "room": "C1.4",
+      "start": 595,
+      "end": 680,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Pre-Calculus I (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "D4",
+      "start": 510,
+      "end": 595,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Functional English",
+      "teacher": "VS MS. Norita Mohsin",
+      "room": "D9",
+      "start": 680,
+      "end": 765,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Programming Fundamentals (Lab)",
+      "teacher": "CS Mr. Fayez Afzaal",
+      "room": "CLab-5",
+      "start": 820,
+      "end": 990,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Object Oriented Programming (Lab)",
+      "teacher": "SE Mr. Hamza Arif",
+      "room": "CLab-12",
+      "start": 595,
+      "end": 765,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Dr. Hafiz Sami Ullah",
+      "room": "D2",
+      "start": 820,
+      "end": 905,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Pre-Calculus II (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "C4",
+      "start": 905,
+      "end": 990,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Database Systems (Lab)",
+      "teacher": "SE Ms. Ammara Ishaq",
+      "room": "CLab-3",
+      "start": 510,
+      "end": 595,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "Seminar Room (D Block)",
+      "start": 820,
+      "end": 905,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME Muzammil Hussain",
+      "room": "D9",
+      "start": 905,
+      "end": 990,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME Dr. Ali Raza",
+      "room": "D2",
+      "start": 595,
+      "end": 680,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "Seminar Room (D Block)",
+      "start": 820,
+      "end": 905,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Computer Networks (Lab)",
+      "teacher": "SE Mr. Muhammad Usman Nasir",
+      "room": "CLab-11",
+      "start": 510,
+      "end": 680,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Computer Networks (2 hr)",
+      "teacher": "SE Mr. Muhammad Usman Nasir",
+      "room": "A1.3",
+      "start": 680,
+      "end": 795,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Software Requirement Engineering",
+      "teacher": "CS Ms. Asma Iqbal",
+      "room": "B11",
+      "start": 820,
+      "end": 905,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Software Requirement Engineering",
+      "teacher": "CS Ms. Asma Iqbal",
+      "room": "C2.4",
+      "start": 510,
+      "end": 595,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Professional Practices (2 hr)",
+      "teacher": "CS Ms. Sidra Iqbal",
+      "room": "A2.2",
+      "start": 680,
+      "end": 795,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Mr. Ahmad Shaf",
+      "room": "C2.5",
+      "start": 680,
+      "end": 795,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Asma",
+      "room": "D3",
+      "start": 820,
+      "end": 905,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "SE Mr. Shehzad Ali",
+      "room": "CLab-6",
+      "start": 510,
+      "end": 680,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "SE Mr. Muhammad Yousaf",
+      "room": "D2",
+      "start": 680,
+      "end": 795,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "SE Mr. Shehzad Ali",
+      "room": "D6",
+      "start": 680,
+      "end": 795,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Mr. M. Arslan Sarwar",
+      "room": "CLab-6",
+      "start": 820,
+      "end": 990,
+      "page": 4
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Software Quality Engineering (2 hr)",
+      "teacher": "SE Ms. Wajiha Farooq",
+      "room": "C3",
+      "start": 680,
+      "end": 795,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "C2.3",
+      "start": 820,
+      "end": 905,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Automated Software Testing (2 hr)",
+      "teacher": "SE Ms. Hafza Mehreen",
+      "room": "C2.3",
+      "start": 680,
+      "end": 795,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Automated Software Testing (Lab)",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "Networking Lab",
+      "start": 820,
+      "end": 990,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Software Project Management (Lab)",
+      "teacher": "CS Mr. Bilal Shabbr Qaisar",
+      "room": "CLab-5",
+      "start": 510,
+      "end": 680,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Agile Software Development",
+      "teacher": "SE Ms. Hafza Mehreen",
+      "room": "D8",
+      "start": 820,
+      "end": 905,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-PCS-2-A",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "B12",
+      "start": 595,
+      "end": 680,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-PCS-1-A",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Dr. Hafiz Sami Ullah",
+      "room": "D2",
+      "start": 820,
+      "end": 905,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-RCS-3-A",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "B12",
+      "start": 595,
+      "end": 680,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "FA25-RCS-3-A",
+      "subject": "Research Methodology",
+      "teacher": "CS Dr. Zafar Iqbal Roy",
+      "room": "HEC Smart Class Room",
+      "start": 905,
+      "end": 990,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Research Methodology",
+      "teacher": "CS Dr. Zafar Iqbal Roy",
+      "room": "HEC Smart Class Room",
+      "start": 905,
+      "end": 990,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Dr. Hafiz Sami Ullah",
+      "room": "D2",
+      "start": 820,
+      "end": 905,
+      "page": 5
+    },
+    {
+      "day": "Monday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Research Methodology",
+      "teacher": "CS Dr. Zafar Iqbal Roy",
+      "room": "HEC Smart Class Room",
+      "start": 905,
+      "end": 990,
+      "page": 5
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Applications of Information and Communication Technologies (Lab)",
+      "teacher": "CS Ms. Samra Firdous Sabir",
+      "room": "CLab-3",
+      "start": 680,
+      "end": 765,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Pre-Calculus I (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "A1.1",
+      "start": 595,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Programming Fundamentals",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C1.4",
+      "start": 905,
+      "end": 990,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Pre-Calculus I (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "A1.1",
+      "start": 595,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Programming Fundamentals (Lab)",
+      "teacher": "CS Mr. Fayez Afzaal",
+      "room": "CLab-12",
+      "start": 820,
+      "end": 990,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Applied Physics (2 hr)",
+      "teacher": "ME Hassan Iqbal",
+      "room": "B10",
+      "start": 680,
+      "end": 795,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Object Oriented Programming (Lab)",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "CLab-12",
+      "start": 595,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Object Oriented Programming",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "D7",
+      "start": 820,
+      "end": 905,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Discrete Structures",
+      "teacher": "CS Dr. Aniqa Rehman",
+      "room": "C4",
+      "start": 905,
+      "end": 990,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Applied Physics (Lab)",
+      "teacher": "ME Zafar Farooq",
+      "room": "Physics Lab",
+      "start": 510,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Discrete Structures",
+      "teacher": "CS Dr. Aniqa Rehman",
+      "room": "C5",
+      "start": 820,
+      "end": 905,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME M Nawaz",
+      "room": "A3",
+      "start": 905,
+      "end": 990,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Data Structures",
+      "teacher": "CS Ms. Tahreem Saeed",
+      "room": "C4",
+      "start": 680,
+      "end": 765,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME Dr. Muhammad Rafi Raza",
+      "room": "C2.2",
+      "start": 510,
+      "end": 595,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Fundamentals of Digital Logic Design (Lab)",
+      "teacher": "EE Mr. Khalid Majeed",
+      "room": "DLD Lab",
+      "start": 820,
+      "end": 990,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Database Systems",
+      "teacher": "SE Dr. Muhammad Shoaib",
+      "room": "C1.4",
+      "start": 510,
+      "end": 595,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Fundamentals of Digital Logic Design (2 hr)",
+      "teacher": "EE Dr. Abuzar Baqir",
+      "room": "C1.2",
+      "start": 680,
+      "end": 795,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME Dr M Aurangzeb",
+      "room": "B5",
+      "start": 595,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Fundamentals of Digital Logic Design (Lab)",
+      "teacher": "EE Mr. Muhammad Asim Noon",
+      "room": "DLD Lab",
+      "start": 510,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Data Structures",
+      "teacher": "CS Mr. Imran Shahzad",
+      "room": "A1.1",
+      "start": 820,
+      "end": 905,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Database Systems",
+      "teacher": "CS Mr. Tariq Rafiq",
+      "room": "C1.2",
+      "start": 595,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Data Structures",
+      "teacher": "CS Mr. Imran Shahzad",
+      "room": "C5",
+      "start": 510,
+      "end": 595,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Database Systems (Lab)",
+      "teacher": "CS Mr. Tariq Rafiq",
+      "room": "CLab-6",
+      "start": 820,
+      "end": 990,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Data Structures",
+      "teacher": "CS Ms. Tahreem Saeed",
+      "room": "C1",
+      "start": 595,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Database Systems",
+      "teacher": "CS Mr. Tariq Rafiq",
+      "room": "C1",
+      "start": 510,
+      "end": 595,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Dr Shaheen",
+      "room": "C1.1",
+      "start": 680,
+      "end": 765,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Data Structures (Lab)",
+      "teacher": "CS Ms. Tahreem Saeed",
+      "room": "CLab-4",
+      "start": 820,
+      "end": 990,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Computer Networks (2 hr)",
+      "teacher": "SE Mr. Syed Ameer Ahmed Gillani",
+      "room": "D7",
+      "start": 680,
+      "end": 795,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Artificial Intelligence (Lab)",
+      "teacher": "CS Mr. Manzar Abbas",
+      "room": "CLab-1",
+      "start": 510,
+      "end": 680,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Amar Rauf",
+      "room": "C2.5",
+      "start": 905,
+      "end": 990,
+      "page": 6
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Artificial Intelligence (2 hr)",
+      "teacher": "CS Mr. Manzar Abbas",
+      "room": "D2",
+      "start": 680,
+      "end": 795,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Information Security (Lab)",
+      "teacher": "CS Mr. Zohaib Hassan",
+      "room": "CLab-3",
+      "start": 510,
+      "end": 595,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Computer Networks (Lab)",
+      "teacher": "CS Ms. Rimsha Rafiq",
+      "room": "Networking Lab",
+      "start": 820,
+      "end": 990,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Misbah",
+      "room": "B12",
+      "start": 595,
+      "end": 680,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Professional Practices (2 hr)",
+      "teacher": "CVE Engr.Maria Talib",
+      "room": "D3",
+      "start": 680,
+      "end": 795,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Information Security (Lab)",
+      "teacher": "CS Mr. Zohaib Hassan",
+      "room": "CLab-9",
+      "start": 820,
+      "end": 990,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Ms. Rimsha Rafiq",
+      "room": "W2",
+      "start": 595,
+      "end": 680,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "CLab-10",
+      "start": 680,
+      "end": 765,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Dr Rida Ayyaz",
+      "room": "C2.4",
+      "start": 595,
+      "end": 680,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Ms. Syda Fatima Usman",
+      "room": "C1.4",
+      "start": 680,
+      "end": 795,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Ms. Syda Fatima Usman",
+      "room": "CLab-3",
+      "start": 820,
+      "end": 990,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Ms. Nosheen Ramzan",
+      "room": "D1",
+      "start": 510,
+      "end": 595,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "CS Mr. Ali Sher Kashif",
+      "room": "CLab-6",
+      "start": 595,
+      "end": 765,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "CLab-7",
+      "start": 510,
+      "end": 595,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "W4",
+      "start": 680,
+      "end": 795,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "C2.4",
+      "start": 905,
+      "end": 990,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "C1.1",
+      "start": 510,
+      "end": 595,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "D6",
+      "start": 680,
+      "end": 795,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Ms. Nosheen Ramzan",
+      "room": "D3",
+      "start": 595,
+      "end": 680,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Ms. Raheela Shahzadi",
+      "room": "C2.5",
+      "start": 680,
+      "end": 795,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Dr. Zeeshan Raza",
+      "room": "D8",
+      "start": 595,
+      "end": 680,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Ms. Raheela Shahzadi",
+      "room": "CLab-11",
+      "start": 820,
+      "end": 990,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Theory of Automata",
+      "teacher": "CS Prof. Dr. Nazir Ahmad Zafar",
+      "room": "D1",
+      "start": 595,
+      "end": 680,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Advanced Web Technologies (2 hr)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "C5",
+      "start": 680,
+      "end": 795,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Advanced Web Technologies (Lab)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "CLab-11",
+      "start": 510,
+      "end": 595,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Linear Algebra",
+      "teacher": "MT Dr. Naeem",
+      "room": "B1",
+      "start": 905,
+      "end": 990,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Theory of Automata",
+      "teacher": "CS Dr. Yawar Abbas Abid",
+      "room": "C5",
+      "start": 595,
+      "end": 680,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Advance Database Systems (2 hr)",
+      "teacher": "CS Ms. Aqsa Tehseen",
+      "room": "A2.1",
+      "start": 680,
+      "end": 795,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Linear Algebra",
+      "teacher": "MT Dr. Zoya",
+      "room": "C1.4",
+      "start": 820,
+      "end": 905,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "MT Dr. Manzoor",
+      "room": "B11",
+      "start": 905,
+      "end": 990,
+      "page": 7
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Theory of Automata",
+      "teacher": "CS Mr. Ghias ul Din Bulbun",
+      "room": "C1.4",
+      "start": 595,
+      "end": 680,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Machine Learning Fundamentals (2 hr)",
+      "teacher": "SE Dr. Muhammad Shoaib",
+      "room": "C1",
+      "start": 680,
+      "end": 795,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Linear Algebra",
+      "teacher": "EE Dr. Atif Mehmood",
+      "room": "B1",
+      "start": 820,
+      "end": 905,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Dr. Zeeshan Raza",
+      "room": "C5",
+      "start": 905,
+      "end": 990,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-A",
+      "subject": "E-Commerce and Digital Marketing (2 hr)",
+      "teacher": "SE Mr. Hafiz Muhammad Mudasar",
+      "room": "C2.4",
+      "start": 680,
+      "end": 795,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-A",
+      "subject": "E-Commerce and Digital Marketing (Lab)",
+      "teacher": "CS Mr. Muhammad Aamir",
+      "room": "CLab-5",
+      "start": 820,
+      "end": 990,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-C",
+      "subject": "Compiler Construction (Lab)",
+      "teacher": "CS Mr. Ghias ul Din Bulbun",
+      "room": "CLab-12",
+      "start": 510,
+      "end": 595,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-C",
+      "subject": "HCI & Computer Graphics (2 hr)",
+      "teacher": "SE Ms. Abida Kausar",
+      "room": "B1",
+      "start": 680,
+      "end": 795,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-C",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "EE Engr. Sohaib",
+      "room": "CLab-3",
+      "start": 595,
+      "end": 680,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-E",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "EE Engr. Sohaib",
+      "room": "CLab-2",
+      "start": 510,
+      "end": 595,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-E",
+      "subject": "Compiler Construction (2 hr)",
+      "teacher": "CS Mr. Syed Nasir Mehdi",
+      "room": "D9",
+      "start": 680,
+      "end": 795,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-E",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "EE Engr. Sohaib",
+      "room": "CLab-7",
+      "start": 820,
+      "end": 905,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-F",
+      "subject": "HCI & Computer Graphics (Lab)",
+      "teacher": "CS Ms. Rimsha Naheed",
+      "room": "CLab-10",
+      "start": 510,
+      "end": 680,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-F",
+      "subject": "Introduction to Computer Architecture (2 hr)",
+      "teacher": "EE Dr. Usman naseem",
+      "room": "D1",
+      "start": 680,
+      "end": 795,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BCS-7-F",
+      "subject": "E-Commerce and Digital Marketing (Lab)",
+      "teacher": "SE Mr. Hafiz Muhammad Mudasar Khan",
+      "room": "CLab-2",
+      "start": 820,
+      "end": 990,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BCS-8-B",
+      "subject": "Parallel and Distributed Computing (Lab)",
+      "teacher": "CS Mr. Gohar Liaqat",
+      "room": "CLab-4",
+      "start": 510,
+      "end": 680,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BCS-8-B",
+      "subject": "Fundamentals of Marketing",
+      "teacher": "MS Dr. Waqas Sadiq",
+      "room": "B12",
+      "start": 905,
+      "end": 990,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BCS-8-C",
+      "subject": "Parallel and Distributed Computing (2 hr)",
+      "teacher": "CS Mr. Gohar Liaqat",
+      "room": "C1.3",
+      "start": 680,
+      "end": 795,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BCS-8-C",
+      "subject": "Professional Practices",
+      "teacher": "CVE Engr.Maria Talib",
+      "room": "C1.3",
+      "start": 510,
+      "end": 595,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BCS-8-C",
+      "subject": "Fundamentals of Marketing",
+      "teacher": "MS Dr. Sadaf Noor",
+      "room": "C2.5",
+      "start": 595,
+      "end": 680,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BCS-8-C",
+      "subject": "Theory of Programming Languages",
+      "teacher": "CS Mr. Ahmad Shaf",
+      "room": "C1",
+      "start": 905,
+      "end": 990,
+      "page": 8
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Programming Fundamentals",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C1.3",
+      "start": 595,
+      "end": 680,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Applications of Information and Communication Technologies (Lab)",
+      "teacher": "CS Ms. Samra Firdous Sabir",
+      "room": "CLab-8",
+      "start": 820,
+      "end": 990,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Programming Fundamentals",
+      "teacher": "CS Mr. Fayez Afzaal",
+      "room": "C4",
+      "start": 510,
+      "end": 595,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Functional English",
+      "teacher": "VS Ms. Iqra Shahid",
+      "room": "D4",
+      "start": 595,
+      "end": 680,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Functional English",
+      "teacher": "VS MS. Norita Mohsin",
+      "room": "D7",
+      "start": 905,
+      "end": 990,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Discrete Structures",
+      "teacher": "CS Mr. Bilal Shabbr Qaisar",
+      "room": "C1.2",
+      "start": 820,
+      "end": 905,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Discrete Structures",
+      "teacher": "MT Dr Shaheen",
+      "room": "C4",
+      "start": 820,
+      "end": 905,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Pre-Calculus II (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "B10",
+      "start": 905,
+      "end": 990,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Database Systems (Lab)",
+      "teacher": "SE Ms. Ammara Ishaq",
+      "room": "CLab-9",
+      "start": 510,
+      "end": 595,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Data Structures (Lab)",
+      "teacher": "SE Ms. Rehana Ghulam",
+      "room": "CLab-7",
+      "start": 595,
+      "end": 765,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Database Systems",
+      "teacher": "SE Ms. Ammara Ishaq",
+      "room": "C1",
+      "start": 820,
+      "end": 905,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Database Systems",
+      "teacher": "CS Mr. Syed Anwaar Mehdi",
+      "room": "C2.3",
+      "start": 595,
+      "end": 680,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Dr. Zoya",
+      "room": "D2",
+      "start": 510,
+      "end": 595,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Fundamentals of Digital Logic Design (2 hr)",
+      "teacher": "EE Mr. Khalid Majeed",
+      "room": "B2",
+      "start": 680,
+      "end": 795,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Data Structures",
+      "teacher": "SE Ms. Rehana Ghulam",
+      "room": "D4",
+      "start": 820,
+      "end": 905,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Information Security (2 hr)",
+      "teacher": "CS Ms. Mahnoor Fatima",
+      "room": "B11",
+      "start": 680,
+      "end": 795,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Artificial Intelligence (Lab)",
+      "teacher": "SE Mr. Fahad Ameen",
+      "room": "CLab-1",
+      "start": 820,
+      "end": 990,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Information Security (2 hr)",
+      "teacher": "CS Mr. Zohaib Hassan",
+      "room": "D4",
+      "start": 680,
+      "end": 795,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Computer Networks (Lab)",
+      "teacher": "SE Mr. Muhammad Usman Nasir",
+      "room": "CLab-10",
+      "start": 820,
+      "end": 990,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "CS Ms. Rimsha Naheed",
+      "room": "C2.2",
+      "start": 680,
+      "end": 795,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "CS Ms. Asma Iqbal",
+      "room": "CLab-8",
+      "start": 510,
+      "end": 680,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Software Design and Architecture",
+      "teacher": "SE Ms. Hafsa Saleem",
+      "room": "D4",
+      "start": 905,
+      "end": 990,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "CLab-2",
+      "start": 595,
+      "end": 680,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "CLab-7",
+      "start": 905,
+      "end": 990,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Software Design and Architecture",
+      "teacher": "SE Ms. Hafsa Saleem",
+      "room": "D3",
+      "start": 820,
+      "end": 905,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Software Design and Architecture",
+      "teacher": "SE Ms. Hafsa Saleem",
+      "room": "D3",
+      "start": 510,
+      "end": 595,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "SE Mr. Shehzad Ali",
+      "room": "CLab-11",
+      "start": 595,
+      "end": 680,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "SE Mr. Muhammad Ali Shahid",
+      "room": "D8",
+      "start": 680,
+      "end": 795,
+      "page": 9
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Automated Software Testing (Lab)",
+      "teacher": "SE Ms. Hafza Mehreen",
+      "room": "CLab-9",
+      "start": 595,
+      "end": 680,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Automated Software Testing (2 hr)",
+      "teacher": "SE Ms. Hafza Mehreen",
+      "room": "C2.3",
+      "start": 680,
+      "end": 795,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Software Quality Engineering (2 hr)",
+      "teacher": "SE Ms. Wajiha Farooq",
+      "room": "C1.5",
+      "start": 680,
+      "end": 795,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Software Quality Engineering (Lab)",
+      "teacher": "SE Ms. Wajiha Farooq",
+      "room": "Networking Lab",
+      "start": 595,
+      "end": 680,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Linear Algebra",
+      "teacher": "MT Dr. Najma Abdul Rehman",
+      "room": "D1",
+      "start": 820,
+      "end": 905,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Design Patterns (Lab)",
+      "teacher": "CS Ms. Sidra Iqbal",
+      "room": "CLab-6",
+      "start": 510,
+      "end": 595,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Software Project Management (Lab)",
+      "teacher": "CS Mr. Bilal Shabbr Qaisar",
+      "room": "CLab-5",
+      "start": 595,
+      "end": 765,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Dr. Fakhar",
+      "room": "B10",
+      "start": 820,
+      "end": 905,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Dr. Fakhar",
+      "room": "D2",
+      "start": 595,
+      "end": 680,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Design Patterns (Lab)",
+      "teacher": "CS Ms. Sidra Iqbal",
+      "room": "CLab-1",
+      "start": 680,
+      "end": 765,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BSE-8-A",
+      "subject": "Human Computer Interaction (2 hr)",
+      "teacher": "SE Mr. Waqar Ali",
+      "room": "B5",
+      "start": 680,
+      "end": 795,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BSE-8-A",
+      "subject": "Operations Research",
+      "teacher": "MT Dr. Hameed Ullah",
+      "room": "C4",
+      "start": 595,
+      "end": 680,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BSE-8-A",
+      "subject": "Human Computer Interaction (Lab)",
+      "teacher": "SE Mr. Waqar Ali",
+      "room": "CLab-5",
+      "start": 510,
+      "end": 595,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP23-BSE-8-A",
+      "subject": "Software Re-Engineering",
+      "teacher": "SE Ms. Wajiha Farooq",
+      "room": "D2",
+      "start": 820,
+      "end": 905,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-PCS-2-A",
+      "subject": "Advanced Big Data Analytics",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C1.3",
+      "start": 905,
+      "end": 990,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-PCS-1-A",
+      "subject": "Advanced Big Data Analytics",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C1.3",
+      "start": 905,
+      "end": 990,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Advanced Computational Models and Algorithms",
+      "teacher": "CS Prof. Dr. Nazir Ahmad Zafar",
+      "room": "HEC Smart Class Room",
+      "start": 820,
+      "end": 905,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Advanced Big Data Analytics",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C1.3",
+      "start": 905,
+      "end": 990,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Advanced Computational Models and Algorithms",
+      "teacher": "CS Prof. Dr. Nazir Ahmad Zafar",
+      "room": "HEC Smart Class Room",
+      "start": 820,
+      "end": 905,
+      "page": 10
+    },
+    {
+      "day": "Tuesday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Advanced Big Data Analytics",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C1.3",
+      "start": 905,
+      "end": 990,
+      "page": 10
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Functional English",
+      "teacher": "ME Saiqa Hafeez",
+      "room": "C1",
+      "start": 595,
+      "end": 680,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Exploring Quantitative Skills",
+      "teacher": "MT Dr Shaheen",
+      "room": "B12",
+      "start": 820,
+      "end": 905,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Programming Fundamentals",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C2.4",
+      "start": 595,
+      "end": 680,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Exploring Quantitative Skills",
+      "teacher": "MT Dr Shaheen",
+      "room": "C4",
+      "start": 510,
+      "end": 595,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME M Nawaz",
+      "room": "A1.2",
+      "start": 595,
+      "end": 680,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Pre-Calculus II (For Only Pre-Medical Students)",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C1",
+      "start": 905,
+      "end": 990,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Discrete Structures",
+      "teacher": "CS Dr. Aniqa Rehman",
+      "room": "C1",
+      "start": 820,
+      "end": 905,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Discrete Structures",
+      "teacher": "CS Dr. Aniqa Rehman",
+      "room": "C5",
+      "start": 595,
+      "end": 680,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Pre-Calculus II (For Only Pre-Medical Students)",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C1",
+      "start": 905,
+      "end": 990,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME M Nawaz",
+      "room": "A1.3",
+      "start": 820,
+      "end": 905,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME Dr. Muhammad Rafi Raza",
+      "room": "B10",
+      "start": 595,
+      "end": 680,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "W2",
+      "start": 820,
+      "end": 905,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Data Structures",
+      "teacher": "CS Ms. Tahreem Saeed",
+      "room": "C4",
+      "start": 680,
+      "end": 765,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Database Systems",
+      "teacher": "SE Dr. Muhammad Shoaib",
+      "room": "B11",
+      "start": 595,
+      "end": 680,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Database Systems (Lab)",
+      "teacher": "CS Mr. Tariq Rafiq",
+      "room": "CLab-6",
+      "start": 820,
+      "end": 990,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Database Systems (Lab)",
+      "teacher": "SE Ms. Ammara Ishaq",
+      "room": "CLab-9",
+      "start": 595,
+      "end": 765,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Data Structures",
+      "teacher": "CS Mr. Imran Shahzad",
+      "room": "C1.4",
+      "start": 510,
+      "end": 595,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Database Systems",
+      "teacher": "SE Dr. Muhammad Shoaib",
+      "room": "C1.4",
+      "start": 820,
+      "end": 905,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Data Structures (Lab)",
+      "teacher": "CS Mr. Imran Shahzad",
+      "room": "CLab-2",
+      "start": 595,
+      "end": 765,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Database Systems",
+      "teacher": "CS Mr. Tariq Rafiq",
+      "room": "C1",
+      "start": 510,
+      "end": 595,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Data Structures",
+      "teacher": "CS Ms. Tahreem Saeed",
+      "room": "C4",
+      "start": 595,
+      "end": 680,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Dr Shaheen",
+      "room": "B5",
+      "start": 680,
+      "end": 765,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME MR Shamaim",
+      "room": "C5",
+      "start": 820,
+      "end": 905,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Amar Rauf",
+      "room": "B1",
+      "start": 510,
+      "end": 595,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Information Security (2 hr)",
+      "teacher": "CS Dr. Yawar Abbas Abid",
+      "room": "C5",
+      "start": 680,
+      "end": 795,
+      "page": 11
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Computer Networks (2 hr)",
+      "teacher": "SE Mr. Syed Ameer Ahmed Gillani",
+      "room": "D6",
+      "start": 680,
+      "end": 795,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Amar Rauf",
+      "room": "B5",
+      "start": 820,
+      "end": 905,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Information Security (2 hr)",
+      "teacher": "CS Ms. Azka Riaz",
+      "room": "W1",
+      "start": 680,
+      "end": 795,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Misbah",
+      "room": "C1.3",
+      "start": 820,
+      "end": 905,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Dr Rida Ayyaz",
+      "room": "C1.3",
+      "start": 510,
+      "end": 595,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "CE Mr.Abdul Khaliq",
+      "room": "W2",
+      "start": 680,
+      "end": 795,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "CS Ms. Huma Nisar",
+      "room": "CLab-11",
+      "start": 595,
+      "end": 765,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "SE Mr. Muhammad Ali Shahid",
+      "room": "CLab-2",
+      "start": 820,
+      "end": 990,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Ms. Rimsha Rafiq",
+      "room": "C5",
+      "start": 510,
+      "end": 595,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "CS Ms. Asma Iqbal",
+      "room": "B11",
+      "start": 680,
+      "end": 795,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Ms. Syda Fatima Usman",
+      "room": "CLab-3",
+      "start": 820,
+      "end": 990,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "CS Mr. Ali Sher Kashif",
+      "room": "CLab-7",
+      "start": 510,
+      "end": 680,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Ms. Nosheen Ramzan",
+      "room": "B11",
+      "start": 820,
+      "end": 905,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Ms. Syda Fatima Usman",
+      "room": "A3",
+      "start": 680,
+      "end": 795,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "CLab-10",
+      "start": 595,
+      "end": 680,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "EE Engr. Sohaib",
+      "room": "CLab-7",
+      "start": 905,
+      "end": 990,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "CS Mr. M. Arslan Sarwar",
+      "room": "C1.1",
+      "start": 680,
+      "end": 795,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Ms. Nosheen Ramzan",
+      "room": "C1.3",
+      "start": 905,
+      "end": 990,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Dr. Zeeshan Raza",
+      "room": "D4",
+      "start": 820,
+      "end": 905,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Machine Learning Fundamentals (Lab)",
+      "teacher": "CS Ms. Raheela Shahzadi",
+      "room": "CLab-4",
+      "start": 510,
+      "end": 680,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Dr. Zeeshan Raza",
+      "room": "D3",
+      "start": 905,
+      "end": 990,
+      "page": 12
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Advance Database Systems (2 hr)",
+      "teacher": "CS Ms. Aqsa Tehseen",
+      "room": "A1.3",
+      "start": 680,
+      "end": 795,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Theory of Automata",
+      "teacher": "CS Mr. Ghias ul Din Bulbun",
+      "room": "C2.5",
+      "start": 595,
+      "end": 680,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Advance Database Systems (Lab)",
+      "teacher": "CS Ms. Aqsa Tehseen",
+      "room": "CLab-4",
+      "start": 820,
+      "end": 990,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-A",
+      "subject": "HCI & Computer Graphics (Lab)",
+      "teacher": "CS Ms. Rimsha Naheed",
+      "room": "CLab-6",
+      "start": 510,
+      "end": 595,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-A",
+      "subject": "HCI & Computer Graphics (2 hr)",
+      "teacher": "CS Ms. Rimsha Naheed",
+      "room": "D3",
+      "start": 680,
+      "end": 795,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-A",
+      "subject": "Compiler Construction (Lab)",
+      "teacher": "CS Ms. Azka Riaz",
+      "room": "CLab-10",
+      "start": 820,
+      "end": 990,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-B",
+      "subject": "E-Commerce and Digital Marketing (2 hr)",
+      "teacher": "CS Mr. Zohaib Hassan",
+      "room": "A1.2",
+      "start": 680,
+      "end": 795,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-B",
+      "subject": "HCI & Computer Graphics (Lab)",
+      "teacher": "SE Mr. Waqar Ali",
+      "room": "CLab-7",
+      "start": 820,
+      "end": 905,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-C",
+      "subject": "Introduction to Computer Architecture (2 hr)",
+      "teacher": "EE Ms. Maham Fatima",
+      "room": "A2.2",
+      "start": 680,
+      "end": 795,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-C",
+      "subject": "E-Commerce and Digital Marketing (Lab)",
+      "teacher": "SE Mr. Hafiz Muhammad Mudasar Khan",
+      "room": "CLab-5",
+      "start": 510,
+      "end": 680,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-D",
+      "subject": "E-Commerce and Digital Marketing (2 hr)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "B10",
+      "start": 680,
+      "end": 795,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-D",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "EE Engr. Sohaib",
+      "room": "CLab-11",
+      "start": 510,
+      "end": 595,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-E",
+      "subject": "E-Commerce and Digital Marketing (2 hr)",
+      "teacher": "SE Mr. Hafiz Muhammad Mudasar",
+      "room": "C2.4",
+      "start": 680,
+      "end": 795,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-E",
+      "subject": "E-Commerce and Digital Marketing (Lab)",
+      "teacher": "CS Mr. Muhammad Aamir",
+      "room": "CLab-5",
+      "start": 820,
+      "end": 990,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BCS-7-F",
+      "subject": "Compiler Construction (2 hr)",
+      "teacher": "CS Mr. Syed Nasir Mehdi",
+      "room": "D1",
+      "start": 680,
+      "end": 795,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-A",
+      "subject": "Fundamentals of Marketing",
+      "teacher": "MS Dr. Rahib Ali",
+      "room": "C1.1",
+      "start": 595,
+      "end": 680,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-A",
+      "subject": "Theory of Programming Languages",
+      "teacher": "CS Mr. Ahmad Shaf",
+      "room": "C2.4",
+      "start": 905,
+      "end": 990,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-A",
+      "subject": "Professional Practices",
+      "teacher": "CVE Engr. M. Yousaf Mushtaq",
+      "room": "C2.5",
+      "start": 820,
+      "end": 905,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-B",
+      "subject": "Parallel and Distributed Computing (2 hr)",
+      "teacher": "CS Mr. Gohar Liaqat",
+      "room": "D4",
+      "start": 680,
+      "end": 795,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-B",
+      "subject": "Theory of Programming Languages",
+      "teacher": "CS Mr. Ahmad Shaf",
+      "room": "C1.2",
+      "start": 595,
+      "end": 680,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-B",
+      "subject": "Professional Practices",
+      "teacher": "CVE Engr. Muhammad Hamza Ijaz",
+      "room": "C2.5",
+      "start": 510,
+      "end": 595,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-B",
+      "subject": "Fundamentals of Marketing",
+      "teacher": "MS Dr. Waqas Sadiq",
+      "room": "C1.2",
+      "start": 820,
+      "end": 905,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-C",
+      "subject": "Fundamentals of Marketing",
+      "teacher": "MS Dr. Sadaf Noor",
+      "room": "C1",
+      "start": 680,
+      "end": 765,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BCS-8-C",
+      "subject": "Professional Practices",
+      "teacher": "CVE Engr.Maria Talib",
+      "room": "C2.4",
+      "start": 820,
+      "end": 905,
+      "page": 13
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Programming Fundamentals (Lab)",
+      "teacher": "CS Mr. Fayez Afzaal",
+      "room": "CLab-1",
+      "start": 510,
+      "end": 680,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Applications of Information and Communication Technologies (2 hr)",
+      "teacher": "CS Ms. Samra Firdous Sabir",
+      "room": "A1.1",
+      "start": 680,
+      "end": 795,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Functional English",
+      "teacher": "CE Ms. Sabeen Amin",
+      "room": "D7",
+      "start": 905,
+      "end": 990,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Applications of Information and Communication Technologies (2 hr)",
+      "teacher": "SE Mr. Shehzad Ali",
+      "room": "C2.2",
+      "start": 680,
+      "end": 795,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Discrete Structures",
+      "teacher": "CS Mr. Bilal Shabbr Qaisar",
+      "room": "C1.2",
+      "start": 510,
+      "end": 595,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Applications of Information and Communication Technologies (Lab)",
+      "teacher": "ME M Naveed",
+      "room": "CLab-11",
+      "start": 820,
+      "end": 990,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Applied Physics (2 hr)",
+      "teacher": "ME Dr M Aurangzeb",
+      "room": "D7",
+      "start": 680,
+      "end": 795,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Applied Physics (Lab)",
+      "teacher": "VS Ms. Maryam",
+      "room": "Physics Lab",
+      "start": 510,
+      "end": 680,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Software Engineering",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C2.2",
+      "start": 905,
+      "end": 990,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Object Oriented Programming",
+      "teacher": "SE Mr. Hamza Arif",
+      "room": "C1.1",
+      "start": 820,
+      "end": 905,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Dr. Zoya",
+      "room": "D1",
+      "start": 595,
+      "end": 680,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Database Systems",
+      "teacher": "SE Ms. Ammara Ishaq",
+      "room": "C2.4",
+      "start": 510,
+      "end": 595,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Fundamentals of Digital Logic Design (2 hr)",
+      "teacher": "EE Dr. M. Saqlain",
+      "room": "C2.3",
+      "start": 680,
+      "end": 795,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Fundamentals of Digital Logic Design (Lab)",
+      "teacher": "EE Mr. Rao Muhammad Kashif",
+      "room": "DLD Lab",
+      "start": 820,
+      "end": 990,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Database Systems",
+      "teacher": "CS Mr. Syed Anwaar Mehdi",
+      "room": "C1.1",
+      "start": 510,
+      "end": 595,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Fundamentals of Digital Logic Design (Lab)",
+      "teacher": "EE Mr. Khalid Majeed",
+      "room": "DLD Lab",
+      "start": 595,
+      "end": 765,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Database Systems (Lab)",
+      "teacher": "CS Mr. Syed Anwaar Mehdi",
+      "room": "CLab-9",
+      "start": 820,
+      "end": 990,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Information Security (Lab)",
+      "teacher": "CS Ms. Mahnoor Fatima",
+      "room": "Networking Lab",
+      "start": 510,
+      "end": 680,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Artificial Intelligence (2 hr)",
+      "teacher": "SE Mr. Fahad Ameen",
+      "room": "D9",
+      "start": 680,
+      "end": 795,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "SE Mr. Hamza Arif",
+      "room": "CLab-6",
+      "start": 595,
+      "end": 765,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Asma",
+      "room": "W2",
+      "start": 510,
+      "end": 595,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Misbah",
+      "room": "B5",
+      "start": 595,
+      "end": 680,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "W4",
+      "start": 680,
+      "end": 795,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "SE Mr. Shehzad Ali",
+      "room": "CLab-2",
+      "start": 510,
+      "end": 595,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "SE Mr. Muhammad Jamshaid Iqbal",
+      "room": "D8",
+      "start": 680,
+      "end": 795,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "SE Mr. Muhammad Yousaf",
+      "room": "Networking Lab",
+      "start": 820,
+      "end": 990,
+      "page": 14
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Advanced Web Technologies (2 hr)",
+      "teacher": "SE Mr. Khuram Nisar",
+      "room": "D2",
+      "start": 680,
+      "end": 795,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Advanced Web Technologies (Lab)",
+      "teacher": "SE Mr. Khuram Nisar",
+      "room": "CLab-3",
+      "start": 510,
+      "end": 680,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "B6",
+      "start": 820,
+      "end": 905,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Linear Algebra",
+      "teacher": "EE Dr. Atif Mehmood",
+      "room": "A1.2",
+      "start": 905,
+      "end": 990,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Software Construction and Development (2 hr)",
+      "teacher": "SE Ms. Hafsa Saleem",
+      "room": "B6",
+      "start": 680,
+      "end": 795,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Software Construction and Development (Lab)",
+      "teacher": "SE Ms. Hafsa Saleem",
+      "room": "CLab-12",
+      "start": 510,
+      "end": 680,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Linear Algebra",
+      "teacher": "MT Dr. Najma Abdul Rehman",
+      "room": "D2",
+      "start": 820,
+      "end": 905,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Agile Software Development",
+      "teacher": "SE Ms. Hafza Mehreen",
+      "room": "D6",
+      "start": 595,
+      "end": 680,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Design Patterns (2 hr)",
+      "teacher": "CS Ms. Sidra Iqbal",
+      "room": "W3",
+      "start": 680,
+      "end": 795,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Dr. Fakhar",
+      "room": "B10",
+      "start": 820,
+      "end": 905,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Software Project Management (2 hr)",
+      "teacher": "CS Mr. Bilal Shabbr Qaisar",
+      "room": "C1.4",
+      "start": 680,
+      "end": 795,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Design Patterns (Lab)",
+      "teacher": "CS Ms. Sidra Iqbal",
+      "room": "CLab-9",
+      "start": 510,
+      "end": 595,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BSE-8-A",
+      "subject": "Operations Research",
+      "teacher": "MT Dr. Hameed Ullah",
+      "room": "D2",
+      "start": 595,
+      "end": 680,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BSE-8-A",
+      "subject": "Human Computer Interaction (Lab)",
+      "teacher": "SE Mr. Waqar Ali",
+      "room": "CLab-3",
+      "start": 680,
+      "end": 765,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP23-BSE-8-A",
+      "subject": "Software Re-Engineering",
+      "teacher": "SE Ms. Wajiha Farooq",
+      "room": "D3",
+      "start": 820,
+      "end": 905,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-PCS-2-A",
+      "subject": "Advanced Big Data Analytics",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C4",
+      "start": 820,
+      "end": 905,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-PCS-2-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C3",
+      "start": 905,
+      "end": 990,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-PCS-1-A",
+      "subject": "Advanced Big Data Analytics",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C4",
+      "start": 820,
+      "end": 905,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-PCS-1-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C3",
+      "start": 905,
+      "end": 990,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA25-RCS-3-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C3",
+      "start": 905,
+      "end": 990,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Advanced Big Data Analytics",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C4",
+      "start": 820,
+      "end": 905,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C3",
+      "start": 905,
+      "end": 990,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Advanced Big Data Analytics",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C4",
+      "start": 820,
+      "end": 905,
+      "page": 15
+    },
+    {
+      "day": "Wednesday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C3",
+      "start": 905,
+      "end": 990,
+      "page": 15
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Applications of Information and Communication Technologies (2 hr)",
+      "teacher": "CS Ms. Samra Firdous Sabir",
+      "room": "B5",
+      "start": 680,
+      "end": 795,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Pre-Calculus I (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "C1.4",
+      "start": 510,
+      "end": 595,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Programming Fundamentals (Lab)",
+      "teacher": "CS Mr. Fayez Afzaal",
+      "room": "CLab-7",
+      "start": 820,
+      "end": 990,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Programming Fundamentals",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C1",
+      "start": 595,
+      "end": 680,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Pre-Calculus I (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "C1.4",
+      "start": 510,
+      "end": 595,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Functional English",
+      "teacher": "ME Saiqa Hafeez",
+      "room": "C1.3",
+      "start": 820,
+      "end": 905,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Pre-Calculus II (For Only Pre-Medical Students)",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C4",
+      "start": 595,
+      "end": 680,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Mr. Hafiz Usama Siddiqui",
+      "room": "C1.1",
+      "start": 905,
+      "end": 990,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Pre-Calculus II (For Only Pre-Medical Students)",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C4",
+      "start": 595,
+      "end": 680,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Mr. Hafiz Usama Siddiqui",
+      "room": "C1",
+      "start": 820,
+      "end": 905,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Database Systems",
+      "teacher": "CS Mr. Syed Anwaar Mehdi",
+      "room": "C1.1",
+      "start": 510,
+      "end": 595,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Database Systems (Lab)",
+      "teacher": "CS Mr. Syed Anwaar Mehdi",
+      "room": "CLab-9",
+      "start": 820,
+      "end": 990,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Fundamentals of Digital Logic Design (Lab)",
+      "teacher": "EE Mr. Rao Muhammad Kashif",
+      "room": "DLD Lab",
+      "start": 595,
+      "end": 765,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Data Structures (Lab)",
+      "teacher": "CS Mr. Imran Shahzad",
+      "room": "CLab-1",
+      "start": 820,
+      "end": 990,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Database Systems",
+      "teacher": "SE Dr. Muhammad Shoaib",
+      "room": "C5",
+      "start": 510,
+      "end": 595,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "EE Mr. Molana Muhammad Yassen",
+      "room": "Seminar Room (D Block)",
+      "start": 680,
+      "end": 795,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C1",
+      "start": 905,
+      "end": 990,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "EE Mr. Molana Muhammad Yassen",
+      "room": "Seminar Room (D Block)",
+      "start": 820,
+      "end": 905,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "ME Muzammil Hussain",
+      "room": "B10",
+      "start": 510,
+      "end": 595,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME MR Shamaim",
+      "room": "B11",
+      "start": 595,
+      "end": 680,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "EE Mr. Molana Muhammad Yassen",
+      "room": "Seminar Room (D Block)",
+      "start": 680,
+      "end": 795,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "EE Mr. Molana Muhammad Yassen",
+      "room": "Seminar Room (D Block)",
+      "start": 820,
+      "end": 905,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Database Systems",
+      "teacher": "CS Mr. Tariq Rafiq",
+      "room": "C1",
+      "start": 510,
+      "end": 595,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Database Systems (Lab)",
+      "teacher": "CS Mr. Tariq Rafiq",
+      "room": "CLab-6",
+      "start": 595,
+      "end": 765,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Fundamentals of Digital Logic Design (Lab)",
+      "teacher": "EE Mr. Rao Muhammad Kashif",
+      "room": "DLD Lab",
+      "start": 820,
+      "end": 990,
+      "page": 16
+    },
+    {
+      "day": "Thursday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Information Security (Lab)",
+      "teacher": "CS Mr. Zohaib Hassan",
+      "room": "CLab-1",
+      "start": 595,
+      "end": 680,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Professional Practices (2 hr)",
+      "teacher": "CVE Engr. Muhammad Hamza Ijaz",
+      "room": "D4",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Amar Rauf",
+      "room": "C1.4",
+      "start": 905,
+      "end": 990,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "CS Dr. Zafar Iqbal Roy",
+      "room": "C5",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "CS Mr. M. Arslan Sarwar",
+      "room": "CLab-6",
+      "start": 820,
+      "end": 990,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Dr Rida Ayyaz",
+      "room": "C5",
+      "start": 595,
+      "end": 680,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "CS Ms. Huma Nisar",
+      "room": "W3",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "SE Mr. Muhammad Jamshaid Iqbal",
+      "room": "CLab-10",
+      "start": 820,
+      "end": 990,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Ms. Syda Fatima Usman",
+      "room": "A1.2",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "CS Ms. Huma Nisar",
+      "room": "CLab-8",
+      "start": 820,
+      "end": 990,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "CS Mr. Ali Sher Kashif",
+      "room": "B11",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "CLab-5",
+      "start": 510,
+      "end": 680,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "SE Mr. Hamza Arif",
+      "room": "CLab-3",
+      "start": 820,
+      "end": 990,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "CE Ms.Amna Bashir",
+      "room": "A3",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "SE Mr. Muhammad Jamshaid Iqbal",
+      "room": "CLab-10",
+      "start": 510,
+      "end": 680,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "CE Mr.Abdul Khaliq",
+      "room": "C2.5",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "CE Mr.Abdul Khaliq",
+      "room": "CLab-4",
+      "start": 510,
+      "end": 595,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "CE Mr.Abdul Khaliq",
+      "room": "CLab-12",
+      "start": 905,
+      "end": 990,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Theory of Automata",
+      "teacher": "CS Prof. Dr. Nazir Ahmad Zafar",
+      "room": "D1",
+      "start": 595,
+      "end": 680,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Advance Database Systems (2 hr)",
+      "teacher": "CS Ms. Aqsa Tehseen",
+      "room": "D6",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Advanced Web Technologies (Lab)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "CLab-6",
+      "start": 510,
+      "end": 595,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-A",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Dr. Zeeshan Raza",
+      "room": "C5",
+      "start": 905,
+      "end": 990,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Advance Database Systems (Lab)",
+      "teacher": "CS Ms. Aqsa Tehseen",
+      "room": "CLab-2",
+      "start": 510,
+      "end": 680,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Machine Learning Fundamentals (2 hr)",
+      "teacher": "CS Ms. Raheela Shahzadi",
+      "room": "C4",
+      "start": 680,
+      "end": 795,
+      "page": 17
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Advanced Web Technologies (2 hr)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "B10",
+      "start": 680,
+      "end": 795,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Dr. Zeeshan Raza",
+      "room": "D6",
+      "start": 595,
+      "end": 680,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BCS-6-C",
+      "subject": "Linear Algebra",
+      "teacher": "EE Dr. Atif Mehmood",
+      "room": "B11",
+      "start": 820,
+      "end": 905,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-A",
+      "subject": "Compiler Construction (2 hr)",
+      "teacher": "CS Ms. Azka Riaz",
+      "room": "D8",
+      "start": 680,
+      "end": 795,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-A",
+      "subject": "HCI & Computer Graphics (Lab)",
+      "teacher": "CS Ms. Rimsha Naheed",
+      "room": "CLab-12",
+      "start": 510,
+      "end": 595,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-A",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "CE Engr. Mubashar Raza",
+      "room": "CLab-11",
+      "start": 820,
+      "end": 990,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-B",
+      "subject": "Introduction to Computer Architecture (2 hr)",
+      "teacher": "EE Ms. Maham Fatima",
+      "room": "D7",
+      "start": 680,
+      "end": 795,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-B",
+      "subject": "HCI & Computer Graphics (Lab)",
+      "teacher": "SE Mr. Waqar Ali",
+      "room": "CLab-1",
+      "start": 510,
+      "end": 595,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-B",
+      "subject": "E-Commerce and Digital Marketing (Lab)",
+      "teacher": "CS Mr. Muhammad Aamir",
+      "room": "CLab-5",
+      "start": 820,
+      "end": 990,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-C",
+      "subject": "E-Commerce and Digital Marketing (2 hr)",
+      "teacher": "SE Mr. Hafiz Muhammad Mudasar",
+      "room": "D2",
+      "start": 680,
+      "end": 795,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-C",
+      "subject": "HCI & Computer Graphics (Lab)",
+      "teacher": "SE Ms. Abida Kausar",
+      "room": "CLab-2",
+      "start": 820,
+      "end": 990,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-D",
+      "subject": "Compiler Construction (Lab)",
+      "teacher": "CS Mr. Ghias ul Din Bulbun",
+      "room": "CLab-11",
+      "start": 510,
+      "end": 680,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-D",
+      "subject": "HCI & Computer Graphics (2 hr)",
+      "teacher": "CS Ms. Mahnoor Fatima",
+      "room": "W2",
+      "start": 680,
+      "end": 795,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-E",
+      "subject": "Compiler Construction (Lab)",
+      "teacher": "CS Mr. Syed Nasir Mehdi",
+      "room": "CLab-8",
+      "start": 510,
+      "end": 680,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-E",
+      "subject": "HCI & Computer Graphics (2 hr)",
+      "teacher": "SE Ms. Abida Kausar",
+      "room": "W4",
+      "start": 680,
+      "end": 795,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-F",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "EE Dr. Usman naseem",
+      "room": "CLab-3",
+      "start": 510,
+      "end": 680,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BCS-7-F",
+      "subject": "HCI & Computer Graphics (2 hr)",
+      "teacher": "CS Ms. Rimsha Naheed",
+      "room": "A1.1",
+      "start": 680,
+      "end": 795,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "SP23-BCS-8-A",
+      "subject": "Parallel and Distributed Computing (Lab)",
+      "teacher": "CS Mr. Gohar Liaqat",
+      "room": "CLab-9",
+      "start": 595,
+      "end": 765,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "SP23-BCS-8-A",
+      "subject": "Professional Practices",
+      "teacher": "CVE Engr. M. Yousaf Mushtaq",
+      "room": "C1.3",
+      "start": 510,
+      "end": 595,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "SP23-BCS-8-B",
+      "subject": "Theory of Programming Languages",
+      "teacher": "CS Mr. Ahmad Shaf",
+      "room": "C2.2",
+      "start": 905,
+      "end": 990,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "SP23-BCS-8-B",
+      "subject": "Professional Practices",
+      "teacher": "CVE Engr. Muhammad Hamza Ijaz",
+      "room": "B12",
+      "start": 820,
+      "end": 905,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "SP23-BCS-8-C",
+      "subject": "Theory of Programming Languages",
+      "teacher": "CS Mr. Ahmad Shaf",
+      "room": "C2.5",
+      "start": 595,
+      "end": 680,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "SP23-BCS-8-C",
+      "subject": "Parallel and Distributed Computing (Lab)",
+      "teacher": "CS Mr. Gohar Liaqat",
+      "room": "CLab-4",
+      "start": 820,
+      "end": 990,
+      "page": 18
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Discrete Structures",
+      "teacher": "CS Mr. Bilal Shabbr Qaisar",
+      "room": "C1.4",
+      "start": 595,
+      "end": 680,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Programming Fundamentals",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C2.4",
+      "start": 820,
+      "end": 905,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BSE-1-A",
+      "subject": "Pre-Calculus I (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "D7",
+      "start": 905,
+      "end": 990,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Functional English",
+      "teacher": "VS Ms. Iqra Shahid",
+      "room": "B1",
+      "start": 510,
+      "end": 595,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-BSE-1-B",
+      "subject": "Pre-Calculus I (For Only Pre-Medical Students)",
+      "teacher": "MT. Dr. Raza",
+      "room": "D7",
+      "start": 905,
+      "end": 990,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Software Engineering",
+      "teacher": "SE Dr. Javed Ferzund",
+      "room": "C2.4",
+      "start": 595,
+      "end": 680,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Object Oriented Programming",
+      "teacher": "SE Mr. Hamza Arif",
+      "room": "C4",
+      "start": 510,
+      "end": 595,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Dr. Hafiz Sami Ullah",
+      "room": "D1",
+      "start": 905,
+      "end": 990,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-BSE-2-A",
+      "subject": "Discrete Structures",
+      "teacher": "MT Dr Shaheen",
+      "room": "C4",
+      "start": 820,
+      "end": 905,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Data Structures",
+      "teacher": "SE Ms. Rehana Ghulam",
+      "room": "C1.2",
+      "start": 820,
+      "end": 905,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME Muzammil Hussain",
+      "room": "D3",
+      "start": 905,
+      "end": 990,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Data Structures",
+      "teacher": "SE Ms. Rehana Ghulam",
+      "room": "D6",
+      "start": 510,
+      "end": 595,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Dr. Zoya",
+      "room": "D4",
+      "start": 595,
+      "end": 680,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME Dr. Ali Raza",
+      "room": "B10",
+      "start": 820,
+      "end": 905,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Software Requirement Engineering",
+      "teacher": "CS Ms. Asma Iqbal",
+      "room": "C1.3",
+      "start": 595,
+      "end": 680,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP25-BSE-4-A",
+      "subject": "Professional Practices (2 hr)",
+      "teacher": "CVE Dr.Waqas Zafar",
+      "room": "W1",
+      "start": 680,
+      "end": 795,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Artificial Intelligence (2 hr)",
+      "teacher": "SE Mr. Fahad Ameen",
+      "room": "D1",
+      "start": 680,
+      "end": 795,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Software Requirement Engineering",
+      "teacher": "CS Ms. Asma Iqbal",
+      "room": "C2.5",
+      "start": 820,
+      "end": 905,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "SE Mr. Muhammad Yousaf",
+      "room": "CLab-7",
+      "start": 510,
+      "end": 680,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "SE Mr. Muhammad Yousaf",
+      "room": "D9",
+      "start": 680,
+      "end": 795,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Software Design and Architecture",
+      "teacher": "SE Ms. Hafsa Saleem",
+      "room": "D2",
+      "start": 905,
+      "end": 990,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Misbah",
+      "room": "D7",
+      "start": 595,
+      "end": 680,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "SE Mr. Shehzad Ali",
+      "room": "C2.3",
+      "start": 680,
+      "end": 795,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Software Design and Architecture",
+      "teacher": "SE Ms. Hafsa Saleem",
+      "room": "D3",
+      "start": 510,
+      "end": 595,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "CLab-12",
+      "start": 820,
+      "end": 905,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Mr. M. Arslan Sarwar",
+      "room": "C2.2",
+      "start": 680,
+      "end": 795,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "SE Mr. Muhammad Ali Shahid",
+      "room": "Networking Lab",
+      "start": 510,
+      "end": 680,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Asma",
+      "room": "W1",
+      "start": 905,
+      "end": 990,
+      "page": 19
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Software Construction and Development (2 hr)",
+      "teacher": "SE Ms. Ammara Ishaq",
+      "room": "C2.5",
+      "start": 510,
+      "end": 595,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Automated Software Testing (Lab)",
+      "teacher": "SE Ms. Hafza Mehreen",
+      "room": "CLab-5",
+      "start": 680,
+      "end": 765,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Linear Algebra",
+      "teacher": "EE Dr. Atif Mehmood",
+      "room": "W1",
+      "start": 595,
+      "end": 680,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Advanced Web Technologies (Lab)",
+      "teacher": "SE Mr. Khuram Nisar",
+      "room": "CLab-12",
+      "start": 595,
+      "end": 765,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "B2",
+      "start": 905,
+      "end": 990,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Design Patterns (Lab)",
+      "teacher": "CS Ms. Sidra Iqbal",
+      "room": "CLab-9",
+      "start": 510,
+      "end": 595,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Software Project Management (2 hr)",
+      "teacher": "CS Mr. Bilal Shabbr Qaisar",
+      "room": "C1.4",
+      "start": 680,
+      "end": 795,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BSE-7-A",
+      "subject": "Agile Software Development",
+      "teacher": "SE Ms. Hafza Mehreen",
+      "room": "D4",
+      "start": 905,
+      "end": 990,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Dr. Fakhar",
+      "room": "D3",
+      "start": 595,
+      "end": 680,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Design Patterns (2 hr)",
+      "teacher": "CS Ms. Sidra Iqbal",
+      "room": "D3",
+      "start": 680,
+      "end": 795,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA23-BSE-7-B",
+      "subject": "Agile Software Development",
+      "teacher": "SE Ms. Hafza Mehreen",
+      "room": "D9",
+      "start": 820,
+      "end": 905,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-PCS-2-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C1.2",
+      "start": 680,
+      "end": 765,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-PCS-1-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C1.2",
+      "start": 680,
+      "end": 765,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-PCS-1-A",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Dr. Hafiz Sami Ullah",
+      "room": "D1",
+      "start": 905,
+      "end": 990,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA25-RCS-3-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C1.2",
+      "start": 680,
+      "end": 765,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C1.2",
+      "start": 680,
+      "end": 765,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Advanced Computational Models and Algorithms",
+      "teacher": "CS Prof. Dr. Nazir Ahmad Zafar",
+      "room": "HEC Smart Class Room",
+      "start": 820,
+      "end": 905,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Understanding of Holy Quran - I (Fehm-e-Quran-I)",
+      "teacher": "VS Dr. Hafiz Sami Ullah",
+      "room": "D1",
+      "start": 905,
+      "end": 990,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C1.2",
+      "start": 680,
+      "end": 765,
+      "page": 20
+    },
+    {
+      "day": "Thursday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Advanced Computational Models and Algorithms",
+      "teacher": "CS Prof. Dr. Nazir Ahmad Zafar",
+      "room": "HEC Smart Class Room",
+      "start": 820,
+      "end": 905,
+      "page": 20
+    },
+    {
+      "day": "Friday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Applications of Information and Communication Technologies (Lab)",
+      "teacher": "CS Ms. Samra Firdous Sabir",
+      "room": "CLab-3",
+      "start": 680,
+      "end": 765,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA26-BCS-1-A",
+      "subject": "Programming Fundamentals",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C1.1",
+      "start": 510,
+      "end": 595,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA26-BCS-1-B",
+      "subject": "Applications of Information and Communication Technologies (Lab)",
+      "teacher": "ME Zafar Farooq",
+      "room": "CLab-4",
+      "start": 510,
+      "end": 680,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Applied Physics (Lab)",
+      "teacher": "ME Zafar Farooq",
+      "room": "Physics Lab",
+      "start": 680,
+      "end": 765,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Applied Physics (Lab)",
+      "teacher": "ME Zafar Farooq",
+      "room": "Physics Lab",
+      "start": 820,
+      "end": 905,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-BCS-2-A",
+      "subject": "Object Oriented Programming",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "D7",
+      "start": 905,
+      "end": 990,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Object Oriented Programming (Lab)",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "CLab-10",
+      "start": 680,
+      "end": 765,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Object Oriented Programming (Lab)",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "CLab-8",
+      "start": 510,
+      "end": 595,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-BCS-2-B",
+      "subject": "Object Oriented Programming",
+      "teacher": "SE Mr. Usman Ali",
+      "room": "D7",
+      "start": 595,
+      "end": 680,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C4",
+      "start": 680,
+      "end": 765,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "EE Mr. Molana Muhammad Yassen",
+      "room": "Seminar Room (D Block)",
+      "start": 510,
+      "end": 680,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-A",
+      "subject": "Database Systems",
+      "teacher": "CS Mr. Syed Anwaar Mehdi",
+      "room": "C4",
+      "start": 820,
+      "end": 905,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME Dr M Aurangzeb",
+      "room": "C1",
+      "start": 680,
+      "end": 765,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "EE Mr. Molana Muhammad Yassen",
+      "room": "Seminar Room (D Block)",
+      "start": 510,
+      "end": 680,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-B",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Ms Sana Nasir",
+      "room": "C1",
+      "start": 820,
+      "end": 905,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Fundamentals of Digital Logic Design (2 hr)",
+      "teacher": "EE Dr. Abuzar Baqir",
+      "room": "C1.3",
+      "start": 680,
+      "end": 795,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-C",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME MR Shamaim",
+      "room": "C1",
+      "start": 595,
+      "end": 680,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Fundamentals of Digital Logic Design (Lab)",
+      "teacher": "EE Mr. Muhammad Asim Noon",
+      "room": "DLD Lab",
+      "start": 510,
+      "end": 680,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-D",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "ME Muzammil Hussain",
+      "room": "C1.4",
+      "start": 820,
+      "end": 905,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "Seminar Room (D Block)",
+      "start": 680,
+      "end": 795,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BCS-3-E",
+      "subject": "Technical and Business Writing",
+      "teacher": "ME MR Shamaim",
+      "room": "C5",
+      "start": 820,
+      "end": 905,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Artificial Intelligence (2 hr)",
+      "teacher": "CS Mr. Manzar Abbas",
+      "room": "D9",
+      "start": 680,
+      "end": 795,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BCS-4-A",
+      "subject": "Computer Networks (Lab)",
+      "teacher": "CS Ms. Rimsha Rafiq",
+      "room": "CLab-9",
+      "start": 820,
+      "end": 990,
+      "page": 21
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Information Security (2 hr)",
+      "teacher": "CS Mr. Zohaib Hassan",
+      "room": "C2.2",
+      "start": 680,
+      "end": 795,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BCS-4-B",
+      "subject": "Artificial Intelligence (Lab)",
+      "teacher": "CS Mr. Manzar Abbas",
+      "room": "CLab-10",
+      "start": 510,
+      "end": 680,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Artificial Intelligence (2 hr)",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "B5",
+      "start": 680,
+      "end": 795,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BCS-4-C",
+      "subject": "Computer Networks (Lab)",
+      "teacher": "SE Ms. Abida Kausar",
+      "room": "CLab-9",
+      "start": 510,
+      "end": 680,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "CS Mr. Ali Sher Kashif",
+      "room": "C1.1",
+      "start": 680,
+      "end": 795,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "CE Mr.Abdul Khaliq",
+      "room": "Networking Lab",
+      "start": 510,
+      "end": 680,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-A",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "CLab-7",
+      "start": 820,
+      "end": 990,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "CS Ms. Rimsha Rafiq",
+      "room": "C2.4",
+      "start": 595,
+      "end": 680,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-B",
+      "subject": "Mobile Application Development (2 hr)",
+      "teacher": "SE Mr. Muhammad Jamshaid Iqbal",
+      "room": "D4",
+      "start": 680,
+      "end": 795,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Ms. Nosheen Ramzan",
+      "room": "C4",
+      "start": 595,
+      "end": 680,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-C",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "B11",
+      "start": 680,
+      "end": 795,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Computer Organization and Assembly Language (2 hr)",
+      "teacher": "SE Mr. Hamza Arif",
+      "room": "C5",
+      "start": 680,
+      "end": 795,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-D",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "C2.5",
+      "start": 820,
+      "end": 905,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "B5",
+      "start": 595,
+      "end": 680,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Computer Organization and Assembly Language (Lab)",
+      "teacher": "EE Engr. Sohaib",
+      "room": "CLab-1",
+      "start": 680,
+      "end": 765,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-E",
+      "subject": "Operating Systems (Lab)",
+      "teacher": "CS Ms. Uzma Latif",
+      "room": "CLab-2",
+      "start": 510,
+      "end": 595,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "CS Mr. M. Arslan Sarwar",
+      "room": "CLab-7",
+      "start": 595,
+      "end": 765,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BCS-5-F",
+      "subject": "Statistics and Probability Theory",
+      "teacher": "MT Ms. Nosheen Ramzan",
+      "room": "C1.3",
+      "start": 510,
+      "end": 595,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Linear Algebra",
+      "teacher": "MT Dr. Zoya",
+      "room": "C1.4",
+      "start": 595,
+      "end": 680,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Advanced Web Technologies (Lab)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "CLab-9",
+      "start": 680,
+      "end": 765,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "SP24-BCS-6-B",
+      "subject": "Advanced Web Technologies (Lab)",
+      "teacher": "CS Ms. Fatima Hasssan",
+      "room": "CLab-7",
+      "start": 510,
+      "end": 595,
+      "page": 22
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-A",
+      "subject": "Introduction to Computer Architecture (2 hr)",
+      "teacher": "CE Engr. Mubashar Raza",
+      "room": "C2.4",
+      "start": 680,
+      "end": 795,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-B",
+      "subject": "Compiler Construction (2 hr)",
+      "teacher": "CS Ms. Azka Riaz",
+      "room": "W4",
+      "start": 680,
+      "end": 795,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-C",
+      "subject": "Compiler Construction (2 hr)",
+      "teacher": "CS Mr. Syed Nasir Mehdi",
+      "room": "D7",
+      "start": 680,
+      "end": 795,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-C",
+      "subject": "Introduction to Computer Architecture (Lab)",
+      "teacher": "EE Engr. Sohaib",
+      "room": "CLab-5",
+      "start": 510,
+      "end": 595,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-C",
+      "subject": "Compiler Construction (Lab)",
+      "teacher": "CS Mr. Ghias ul Din Bulbun",
+      "room": "CLab-1",
+      "start": 820,
+      "end": 905,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-D",
+      "subject": "Compiler Construction (2 hr)",
+      "teacher": "CS Mr. Ghias ul Din Bulbun",
+      "room": "C2.3",
+      "start": 680,
+      "end": 795,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-D",
+      "subject": "HCI & Computer Graphics (Lab)",
+      "teacher": "CS Ms. Mahnoor Fatima",
+      "room": "CLab-6",
+      "start": 510,
+      "end": 680,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-E",
+      "subject": "Introduction to Computer Architecture (2 hr)",
+      "teacher": "EE Ms. Maham Fatima",
+      "room": "D8",
+      "start": 680,
+      "end": 795,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA23-BCS-7-E",
+      "subject": "HCI & Computer Graphics (Lab)",
+      "teacher": "SE Mr. Waqar Ali",
+      "room": "CLab-12",
+      "start": 510,
+      "end": 680,
+      "page": 23
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "B12",
+      "start": 595,
+      "end": 680,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Data Structures",
+      "teacher": "SE Ms. Rehana Ghulam",
+      "room": "C1.4",
+      "start": 680,
+      "end": 765,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BSE-3-A",
+      "subject": "Calculus and Analytic Geometry",
+      "teacher": "MT Dr. Zoya",
+      "room": "B5",
+      "start": 820,
+      "end": 905,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "B12",
+      "start": 595,
+      "end": 680,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-BSE-3-B",
+      "subject": "Data Structures (Lab)",
+      "teacher": "SE Ms. Rehana Ghulam",
+      "room": "CLab-10",
+      "start": 820,
+      "end": 990,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Artificial Intelligence (Lab)",
+      "teacher": "SE Mr. Fahad Ameen",
+      "room": "CLab-1",
+      "start": 510,
+      "end": 680,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Computer Networks (2 hr)",
+      "teacher": "SE Mr. Muhammad Usman Nasir",
+      "room": "B10",
+      "start": 680,
+      "end": 795,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "SP25-BSE-4-B",
+      "subject": "Information Security (Lab)",
+      "teacher": "CS Mr. Zohaib Hassan",
+      "room": "CLab-3",
+      "start": 820,
+      "end": 990,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Operating Systems (2 hr)",
+      "teacher": "CS Ms. Asma Iqbal",
+      "room": "D3",
+      "start": 680,
+      "end": 795,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BSE-5-A",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Mr. Ahmad Shaf",
+      "room": "CLab-4",
+      "start": 820,
+      "end": 990,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Web Technologies (2 hr)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "D6",
+      "start": 680,
+      "end": 795,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Web Technologies (Lab)",
+      "teacher": "CS Mr. Imdad Hussain",
+      "room": "CLab-2",
+      "start": 595,
+      "end": 680,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BSE-5-B",
+      "subject": "Mobile Application Development (Lab)",
+      "teacher": "SE Mr. Muhammad Yousaf",
+      "room": "CLab-11",
+      "start": 820,
+      "end": 990,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Software Design and Architecture",
+      "teacher": "SE Ms. Hafsa Saleem",
+      "room": "B4",
+      "start": 680,
+      "end": 765,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "FA24-BSE-5-C",
+      "subject": "Multivariable Calculus",
+      "teacher": "MT Dr. Asma",
+      "room": "D1",
+      "start": 595,
+      "end": 680,
+      "page": 24
+    },
+    {
+      "day": "Friday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Software Quality Engineering (Lab)",
+      "teacher": "SE Ms. Wajiha Farooq",
+      "room": "CLab-5",
+      "start": 595,
+      "end": 765,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP24-BSE-6-A",
+      "subject": "Software Construction and Development (Lab)",
+      "teacher": "SE Ms. Ammara Ishaq",
+      "room": "CLab-5",
+      "start": 820,
+      "end": 990,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Advanced Web Technologies (2 hr)",
+      "teacher": "SE Mr. Khuram Nisar",
+      "room": "D1",
+      "start": 680,
+      "end": 795,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Software Quality Engineering (Lab)",
+      "teacher": "SE Ms. Wajiha Farooq",
+      "room": "CLab-11",
+      "start": 510,
+      "end": 595,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP24-BSE-6-B",
+      "subject": "Design and Analysis of Algorithms",
+      "teacher": "SE Ms. Amna Khan",
+      "room": "C1.2",
+      "start": 905,
+      "end": 990,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-PCS-2-A",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "Seminar Room (D Block)",
+      "start": 680,
+      "end": 795,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-PCS-2-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C5",
+      "start": 905,
+      "end": 990,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-PCS-2-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C1.1",
+      "start": 820,
+      "end": 905,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "FA26-PCS-1-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C5",
+      "start": 905,
+      "end": 990,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "FA26-PCS-1-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C1.1",
+      "start": 820,
+      "end": 905,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-RCS-3-A",
+      "subject": "Understanding of Holy Quran - II (Fehm-e-Quran-II)",
+      "teacher": "MS Dr.H.M Arshad",
+      "room": "Seminar Room (D Block)",
+      "start": 680,
+      "end": 795,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-RCS-3-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C5",
+      "start": 905,
+      "end": 990,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "FA25-RCS-3-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C1.1",
+      "start": 820,
+      "end": 905,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C5",
+      "start": 905,
+      "end": 990,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "SP26-RCS-2-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C1.1",
+      "start": 820,
+      "end": 905,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Explainable Artificial Intelligence",
+      "teacher": "CS Dr. Inaam ul Haq",
+      "room": "C5",
+      "start": 905,
+      "end": 990,
+      "page": 25
+    },
+    {
+      "day": "Friday",
+      "section": "FA26-RCS-1-A",
+      "subject": "Multi-agent Systems",
+      "teacher": "CS Dr. Muhammad Farhan",
+      "room": "C1.1",
+      "start": 820,
+      "end": 905,
+      "page": 25
+    }
+  ]
+}
